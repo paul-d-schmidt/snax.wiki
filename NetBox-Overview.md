@@ -1,0 +1,3 @@
+NetBox offers many benefits as a base for our configuration data.  We are using it primarily due to its strong data model, easy to use API and the user-friendly web interface for both sharing and entering data.
+
+When specifying configuration in NetBox, we are not looking to represent every bit of configuration.  If there is a best practice to follow or data that can be inferred, then there is no need to have that data present in NetBox.  We are also using NetBox as a source of truth and not as a means to capture operational data, such as MAC addresses on a production network.  These two influences mean that there are a lot of capabilities and fields in NetBox that we are not going to use.
