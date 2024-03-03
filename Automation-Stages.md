@@ -4,11 +4,11 @@ Automation isn't conceptually complicated.  The basic tasks that need to be acco
 2. Render a configuration based on those facts.
 3. Deploy the device configuration.
 
-The first stage of fact collection connects to NetBox, and then processes and presents the information based on the Python libraries under the Netbox directory.  You can access this stage by running:
+The first stage of fact collection connects to NetBox, and then processes and presents the information based on the Python libraries under the `Netbox` directory.  You can access this stage by running:
 
 ```deploy --configsource --switch=<switch>```
 
-The second stage uses the Jinja2 templates under the templates directory to render a device configuration.  You can access this stage by running: 
+The second stage uses the Jinja2 templates under the `templates` directory to render a device configuration.  You can access this stage by running: 
 
 ```deploy --configdump --switch=<switch>```
 
