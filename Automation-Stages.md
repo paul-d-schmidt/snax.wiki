@@ -6,16 +6,16 @@ Automation isn't conceptually complicated.  The basic tasks that need to be acco
 
 The first stage of fact collection connects to NetBox, and then processes and presents the information based on the Python libraries under the Netbox directory.  You can access this stage by running:
 
-deploy --configsource --switch=<switch>
+```deploy --configsource --switch=<switch>```
 
 The second stage uses the Jinja2 templates under the templates directory to render a device configuration.  You can access this stage by running: 
 
-deploy --configdump --switch=<switch>
+```deploy --configdump --switch=<switch>```
 
 The third stage has two operational modes, one that shows the configuration differences and one that applies the new configuration.  To just display any configuration differences, run:
 
-deploy --switch=<switch>
+```deploy --switch=<switch>```
 
 and if you wish to apply the changes, add the commit option:
 
-deploy --switch=<switch> --commit
+```deploy --switch=<switch> --commit```
